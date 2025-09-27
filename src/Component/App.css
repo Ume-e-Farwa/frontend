@@ -1,0 +1,122 @@
+body {
+  background: #0b0b0b;
+}
+
+.app {
+  background: linear-gradient(160deg, #0b0b0b 0%, #0f0f0f 100%);
+}
+
+.btn-success {
+  background-color: #00d084 !important;
+  border: none;
+}
+
+
+
+
+
+
+
+
+
+
+/* Navbar Background */
+.bg-black {
+  background-color: #000 !important;
+}
+
+/* Custom Button */
+.custom-btn {
+  position: relative;
+  overflow: hidden;
+  font-size: 1.2rem; /* bigger font */
+  font-weight: bold;
+  border-radius: 50px;
+  border: 2px solid #00d084;
+  background-color: transparent;
+  color: #00d084;
+  transition: all 0.4s ease-in-out;
+}
+
+/* Default text */
+.custom-btn .default-text {
+  display: inline-block;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* Hover text (hidden by default) */
+.custom-btn .hover-text {
+  position: absolute;
+  top: 100%; /* hidden below */
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  color:#00d084;
+}
+
+/* On hover: shift Let's Talk up and bring Go Start */
+.custom-btn:hover .default-text {
+  transform: translateY(-150%);
+  opacity: 0;
+}
+
+.custom-btn:hover .hover-text {
+  top: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+
+.second{
+    text-align: center;
+    margin-top: 35px;
+    color:rgb(222, 228, 233);
+}
+/* Brands Section */
+.brands-section {
+  overflow: hidden;
+  position: relative;
+}
+
+.brand-slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(250px * 14); /* adjust based on brands */
+  animation: scrollLeft 20s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.brand {
+  width: 250px;
+  text-align: center;
+  padding: 10px;
+}
+
+.brand-name {
+  font-size: 2rem;       /* bigger font */
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase; /* make all caps */
+  letter-spacing: 2px;
+}
+
+/* Green Line */
+.green-line {
+  width: 100%;
+  height: 4px;
+  background-color: #00d084;
+  border-radius: 2px;
+}
